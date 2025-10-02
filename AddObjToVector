@@ -1,0 +1,42 @@
+
+#include <iostream>
+#include <vector>
+
+using namespace std;
+
+class clsB
+{
+public:
+    // Parameterized Constructor
+    clsB(int number)
+    {
+        y = number;
+    }
+
+    int y;
+
+    void Show()
+    {
+        cout << "Current value of y = " << y << endl;
+    }
+};
+
+int main()
+{
+    vector<clsB> myVector;
+    short totalObjects = 5;
+
+    // Add objects to the vector
+    for (int j = 0; j < totalObjects; j++)
+    {
+        myVector.push_back(clsB(j * 2)); 
+    }
+
+    // Display contents
+    for (int j = 0; j < totalObjects; j++)
+    {
+        myVector[j].Show();
+    }
+
+    system("pause>0");
+}
